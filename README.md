@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://oyazigi.github.io"><img src="https://img.shields.io/badge/Site-oyazigi.github.io-5EEAD4?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Site pessoal"></a>
   <a href="https://www.linkedin.com/in/victor-yazigi-75549521a/"><img src="https://img.shields.io/badge/LinkedIn-Victor%20Yazigi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:victoryazigicontv@gmail.com"><img src="https://img.shields.io/badge/E--mail-victoryazigicontv%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
   <img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-2ea44f?style=for-the-badge" alt="Aberto a oportunidades">
